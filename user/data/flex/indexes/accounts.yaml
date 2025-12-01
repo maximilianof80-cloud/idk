@@ -1,0 +1,9 @@
+version: '1.2'
+timestamp: 1764595197
+count: 1
+index:
+  mrice:
+    storage_key: mrice
+    storage_timestamp: 1764595197
+    key: mrice
+    email: maximilianof80@gmail.com
